@@ -1,0 +1,4 @@
+- How to use containers (divs) to structure a UI
+- Parent-child relationships in HTML/CSS
+- Styling with CSS to create a visually appealing design
+- Using CSS flexbox for centering and alignment

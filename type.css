@@ -1,0 +1,55 @@
+/* Parent the entire tape recorder box */
+.tape-recorder {
+    width: 300px;   /* width of the box */
+    height: 250px;  /* height of the box */
+    background-color: blue; /* background color of the box */
+    border-radius: 15px; /* rounded corners */
+    padding: 20px; /* space inside box edges, espacio dentro de los border de la caja */
+    margin: 50px auto; /* center the box horizontal on the page, centra la caja horizontalmente en la página */;
+    text-align: center; /* center text inside the box, centra el texto dentro de la caja  */
+}
+.tape-recorder:hover {
+    background-color: rgba(0, 97, 139, 0.623); /* record button hover color, color del botón de grabación al pasar el cursor */
+}
+
+/* Child 1 Styling the tittle */
+.tape-recorder h1 {
+    font-family:'Gill Sans', sans-serif; /* font type */
+    color: white; /* text color */
+    margin-bottom: 20px; /* space below the title, espacio debajo del título */
+}
+/* Child 2 Buttons container */
+.button-container {
+    display: flex; /* will make buttons sit side by side, ara que los botones se coloquen uno de lado de otro */
+    justify-content: space-around; /* space around each button, espacio alrededor de cada botón */;
+    margin-top: 65px;
+}
+/* GRANDCHILDREN: individual buttons */
+.record-button, .play-button, .stop-button {
+    width: 80px; /* button width, el ancho del botón */
+    height: 80px; /* button height, la altura del botón */
+    padding:  10px; /* the size of the buttons, el tamaño de los botones */
+    border-radius: 50%; /* makes buttons circular, hace que los botones sean circulares */
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+/* individual and specific color for each button */
+.record-button {
+    background-color: gainsboro; /* record button color, color del botón de grabación */
+}
+.play-button {
+    background-color: rgb(2, 174, 2); /* play button color, color del botón de reproducción */
+}
+.stop-button {
+    background-color: red; /* stop button color, color del botón de parada */
+}  
+
+.record-button:hover {
+    background-color: darkgray; /* record button hover color, color del botón de grabación al pasar el cursor */
+}
+.play-button:hover {
+    background-color: rgb(2, 85, 2); /* play button hover color, color del botón de reproducción al pasar el cursor */
+}
+.stop-button:hover {
+    background-color: darkred; /* stop button hover color, color del botón de parada al pasar el cursor */
+}
